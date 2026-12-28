@@ -1,0 +1,48 @@
+@media screen and (max-width:1005px){
+    .navbar{
+        position: relative;
+    }
+
+    .menu{
+        display: none;
+    }
+   
+    .logo{
+        margin:0;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .logo img{
+       width: 200px;
+       margin: 0 auto;
+    }
+
+    .header{
+        padding-top: 50px;
+        box-shadow: none;
+    }
+
+    .headline{
+        flex: 100%;
+        margin: 5%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .headline p{
+        text-align: center;
+    }
+
+    .img-headline{
+        flex: 100%;
+        margin: 5%;
+        text-align: center;
+    }
+
+   .card{
+    width: 100%;
+   }
+}
